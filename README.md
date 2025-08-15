@@ -4,12 +4,12 @@ A Vue 3 project that fetches real-time weather data and currency exchange rates 
 
 ## Features
 - Search weather by city (OpenWeatherMap API)
-- Get USD to EUR exchange rate (ExchangeRate API)
-- Responsive UI with Tailwind CSS / Bootstrap
+- Get USD to EUR exchange rate (ER API)
+- Responsive UI with CSS3 / Vue.js
 
 ## APIs Used
 - [OpenWeatherMap](https://openweathermap.org/api)
-- [ExchangeRate API](https://exchangerate.host/)
+- [ER API](https://open.er-api.com/)
 
 ## Installation
 ```bash
